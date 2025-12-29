@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "AIzaSyCQbjjKO4ZtqLgfBbZAzXgKd40umnes2Zc" # api key gemini
+API_KEY = "" # api key gemini
 
 def list_models():
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
